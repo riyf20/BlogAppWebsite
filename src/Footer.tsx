@@ -12,14 +12,14 @@ function Footer() {
         
         <div className='pt-4 flex w-[60%]'>
 
-            <a href='https://rf-blogs.vercel.app/' target='_blank' rel='noopener noreferrer' 
+            <a href='https://rf-nodepoint.vercel.app/' target='_blank' rel='noopener noreferrer' 
                 className="bg-white w-fit p-3 shadow-2xl shadow-black/30 rounded-3xl gap-2 flex mr-auto hover:scale-[1.1] ease-in transition-[0.6s] cursor-pointer"
             >
                 <img src={images.blogWebsiteLogo} alt="logo" width={28} height={28}/>
-                <p className='text-lg align-middle self-center'>Blog Website</p>
+                <p className='text-lg align-middle self-center'>NodePoint</p>
             </a>
 
-            <a href='https://riyan-fardin.vercel.app/' target='_blank' rel='noopener noreferrer' 
+            <a href='https://riyanfardin.app/' target='_blank' rel='noopener noreferrer' 
                 className="bg-white w-fit p-3 shadow-2xl shadow-black/30 rounded-3xl gap-2 flex self-center hover:scale-[1.1] ease-in transition-[0.6s] cursor-pointer"
             >
                 <img src={images.portfolio} alt="logo" width={26} className='scale-[0.9]' />
