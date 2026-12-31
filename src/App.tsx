@@ -1,3 +1,4 @@
+import Banner from "./Banner";
 import Contact from "./Contact";
 import Demo from "./Demo";
 import Features from "./Features";
@@ -13,6 +14,7 @@ function App() {
 
   return (
     <>
+      <Banner/>
       <Navbar/>
       <div className="h-[800px]">
         <Intro />

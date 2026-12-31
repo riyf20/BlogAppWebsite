@@ -16,7 +16,7 @@ function Navbar() {
   }, [])
 
   return (
-    <div className="w-full flex justify-center items-center fixed top-0 left-0 right-0 z-50">
+    <div className="w-full h-0 flex justify-center items-start sticky top-0 z-50">
       
         <div
         className={`w-[80%] justify-center mx-6 md:mx-28 mt-5 px-6 py-3 rounded-full transition-colors duration-300 backdrop-blur-md 
