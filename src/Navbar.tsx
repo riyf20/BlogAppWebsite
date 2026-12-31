@@ -28,7 +28,7 @@ function Navbar() {
         <ul className="flex justify-around items-center gap-6 font-medium text-xl text-white">
             <li><AnchorLink offset={100} href="#intro">Home</AnchorLink></li>
             <li><AnchorLink offset={20} href="#features">Features</AnchorLink></li>
-            <li><AnchorLink href="#demo">Demo</AnchorLink></li>
+            <li><AnchorLink href="#demo">Status</AnchorLink></li>
             <li><AnchorLink offset={30} href="#contact">Contact</AnchorLink></li>
         </ul>
         </div>

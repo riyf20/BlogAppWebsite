@@ -170,9 +170,9 @@ function Features() {
             viewport={{ once: false, amount: 0.2 }}
             transition={{ duration: 1.6 }}
             >
-                <p className='text-xl font-semibold text-center mt-[24px]'>Continous Updates</p>
+                <p className='text-xl font-semibold text-center mt-[24px]'>Built with Expo</p>
             </motion.div>
-            <p className='text-md font-light text-gray-600 text-center mt-[2px]'>Built using Expo so you always stay updated.</p>
+            <p className='text-md font-light text-gray-600 text-center mt-[2px]'>Made with React Native and TypeScript.</p>
 
             <div className='flex justify-center items-center mt-[12px]'>
                 <motion.div

@@ -11,7 +11,7 @@ function Intro() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
         > 
-          <p className='text-5xl font-bold'>All new blogs app</p>
+          <p className='text-5xl font-bold'>Blog App</p>
         </motion.div>
 
         <motion.div
@@ -27,7 +27,7 @@ function Intro() {
           animate={{ opacity: 1}}
           transition={{ duration: 1 , delay: 1.2}}
         > 
-          <p className='text-lg font-light text-gray-600'>Demo Available Now</p>
+          <p className='text-lg font-light text-gray-600'>This app has been retired</p>
         </motion.div>
 
       </div>

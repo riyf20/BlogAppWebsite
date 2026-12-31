@@ -89,7 +89,7 @@ function Contact() {
     <div id="contact" className='bg-gray-200 w-full pb-[100px]'>
         <p className='text-center text-3xl font-bold pt-[75px]'>Contact me</p>
         <p className='text-center text-lg'>
-          Have any questions or would like to see a feature be added?
+          Have any questions about the app?
         </p>
         <p className='text-center text-lg'>
           I'd love to hear from you! Fill out the form below and I'll reach out to you as soon as possible!

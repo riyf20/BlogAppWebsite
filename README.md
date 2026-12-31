@@ -1,5 +1,7 @@
 # Blog App Website
 
+> **The Blog App has been retired.** The blog platform continues as [NodePoint](https://rf-nodepoint.vercel.app/).
+
 Welcome! This project showcases both the web and mobile versions of my blog platform. The Blog App enables users to share posts, interact with others, and enjoy a seamless experience across devices. The mobile app offers all features with an enhanced native interface.
 
 ## 🚀 Technologies & Dependencies
